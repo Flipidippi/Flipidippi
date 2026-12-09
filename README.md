@@ -7,6 +7,6 @@
 - 📫 How to reach me: Join my Discord Server and write me an DM
 
 
-# Socials
+## Socials
 
-[Discord](https://discord.gg/)
+[Discord](https://discord.gg/rVYbEUMPqQ)
